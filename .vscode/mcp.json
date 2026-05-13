@@ -6,7 +6,14 @@
 				"@playwright/mcp@latest"
 			],
 			"type": "stdio"
-		}
+		},
+		 "excel": {
+            "command": "npx",
+            "args": ["--yes", "@negokaz/excel-mcp-server"],
+            "env": {
+                "EXCEL_MCP_PAGING_CELLS_LIMIT": "4000"
+            }
+        }
 	},
 	"inputs": []
 }
